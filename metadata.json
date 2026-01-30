@@ -1,0 +1,5 @@
+{
+  "name": "Hotel Reservation System",
+  "description": "A comprehensive hotel booking platform with room categorization, reservation management, payment simulation, and AI-powered concierge assistance.",
+  "requestFramePermissions": []
+}
